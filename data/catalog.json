@@ -1,0 +1,90 @@
+{
+  "categories": [
+    { "id": "kanjivaram", "label": "કાંજીવરમ" },
+    { "id": "patola", "label": "પાટણ પટોળા" },
+    { "id": "designer", "label": "ડિઝાઇનર સાડી" },
+    { "id": "bridal", "label": "ફેન્સી અને બ્રાઇડલ" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category": "kanjivaram",
+      "title": "શુદ્ધ કાંજીવરમ સિલ્ક સાડી",
+      "englishTitle": "Pure Kanjivaram Silk Saree",
+      "fabric": "પ્યોર મલબેરી સિલ્ક અને અસલી ગોલ્ડન જરી બોર્ડર",
+      "occasion": "લગ્ન અને શુભ પ્રસંગ",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 2,
+      "category": "patola",
+      "title": "રાજવી પાટણ પટોળા સિલ્ક",
+      "englishTitle": "Patola Silk Saree",
+      "fabric": "પરંપરાગત ડબલ ઇકત વણાટ અને રિચ પલ્લુ",
+      "occasion": "પરંપરાગત અને તહેવાર",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 3,
+      "category": "designer",
+      "title": "આર્ટ ડિઝાઇનર હેન્ડવર્ક સાડી",
+      "englishTitle": "Art Designer Saree",
+      "fabric": "પ્રીમિયમ ઓર્ગેન્ઝા / ટિશ્યુ સિલ્ક સાથે ઝરદોશી વર્ક",
+      "occasion": "રિસેપ્શન અને પાર્ટી વેર",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 4,
+      "category": "bridal",
+      "title": "રોયલ બ્રાઇડલ પાનેતર અને ઘરચોળા",
+      "englishTitle": "Fancy & Bridal Collection",
+      "fabric": "હેવી બાંધણી, ગજી સિલ્ક અને બ્રાઇડલ એમ્બ્રોઇડરી",
+      "occasion": "બ્રાઇડલ વેડિંગ ટ્રુસો",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 5,
+      "category": "kanjivaram",
+      "title": "મરૂન એન્ડ ગોલ્ડ ટેમ્પલ બોર્ડર કાંજીવરમ",
+      "englishTitle": "Temple Border Kanjivaram",
+      "fabric": "હેન્ડલૂમ પ્યોર સિલ્ક અને એન્ટિક કોપર-ગોલ્ડ જરી",
+      "occasion": "બ્રાઇડલ અને ફેસ્ટિવ",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1610030469668-8e9f641aaf27?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 6,
+      "category": "patola",
+      "title": "ગુજરાતી હેરિટેજ નવરત્ન પટોળા",
+      "englishTitle": "Navratna Heritage Patola",
+      "fabric": "શુદ્ધ રેશમ અને પરંપરાગત હાથી-પોપટ ભાત",
+      "occasion": "લગ્ન અને ખાસ અવસર",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1618901185975-d59f7091bcfe?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 7,
+      "category": "designer",
+      "title": "પેસ્ટલ શેડ સ્ટોન એન્ડ કટદાના સાડી",
+      "englishTitle": "Pastel Cutdana Designer Saree",
+      "fabric": "સોફ્ટ શિફોન અને પ્યોર ક્રેપ સિલ્ક",
+      "occasion": "સંગીત અને કોકટેલ પાર્ટી",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1609357605129-26f69add5d6e?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 8,
+      "category": "bridal",
+      "title": "મહારાણી વેલ્વેટ અને સિલ્ક બ્રાઇડલ સાડી",
+      "englishTitle": "Maharani Bridal Edition",
+      "fabric": "બનારસી બ્રોકેડ અને રિચ જરી-રેશમ વર્ક",
+      "occasion": "નવવધૂ ખાસ સંગ્રહ",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1631233859262-0d7b12ea7d4c?auto=format&fit=crop&w=700&q=80"
+    }
+  ]
+}

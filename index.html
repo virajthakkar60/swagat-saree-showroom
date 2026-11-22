@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="gu" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>સ્વાગત સાડી શો રૂમ | Swagat Sarees Show Room - Morbi (Est. 2000)</title>
+
+    <!-- Google Fonts: Noto Sans Gujarati & Playfair Display & Cinzel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Noto+Sans+Gujarati:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: {
+                            DEFAULT: '#4A0E17',
+                            dark: '#32080E',
+                            light: '#681622',
+                        },
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#E8CC6B',
+                            dark: '#AA8820',
+                        },
+                        ivory: {
+                            DEFAULT: '#FDFBF7',
+                            warm: '#F5EFE6',
+                        }
+                    },
+                    fontFamily: {
+                        gujarati: ['"Noto Sans Gujarati"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        cinzel: ['"Cinzel"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans Gujarati', sans-serif;
+            background-color: #FDFBF7;
+            color: #2A1215;
+        }
+
+        /* Subtle Royal Pattern Overlay */
+        .royal-pattern {
+            background-color: #4A0E17;
+            background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px), radial-gradient(rgba(212, 175, 55, 0.08) 1px, #4A0E17 1px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+
+        /* Gold Shimmer Text */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #F3DC8B 0%, #D4AF37 50%, #B48B1E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Custom Decorative Border */
+        .gold-border-frame {
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            box-shadow: 0 10px 30px -10px rgba(74, 14, 23, 0.15);
+        }
+
+        /* Smooth Card Hover */
+        .saree-card {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+        .saree-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px -12px rgba(74, 14, 23, 0.22);
+        }
+
+        /* Hide scrollbar for horizontal category pills on mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-maroon selection:text-gold">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-maroon-dark text-ivory text-xs sm:text-sm py-2 px-4 border-b border-gold/30">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+            <p class="tracking-wide text-gold-light">
+                <i class="fa-solid fa-crown mr-1.5 text-gold"></i>
+                ઈ.સ. ૨૦૦૦ થી મોરબીનો વિશ્વસનીય પરિવાર શોરૂમ | Celebrating 25+ Years of Heritage
+            </p>
+            <div class="flex items-center space-x-4 text-xs">
+                <a href="tel:+917016837641" class="hover:text-gold transition" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-phone mr-1 text-gold"></i> 70168 37641
+                </a>
+                <span class="text-gold/40">|</span>
+                <a href="https://instagram.com/SWAGAT_SAREES_SHOW_ROOM" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition">
+                    <i class="fa-brands fa-instagram mr-1 text-gold"></i> @SWAGAT_SAREES_SHOW_ROOM
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="sticky top-0 z-40 bg-maroon/95 backdrop-blur-md border-b border-gold/30 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+
+                <!-- Brand Logo & Name -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <!-- Custom Emblem SVG matching brand identity -->
+                    <div class="w-12 h-12 rounded-full border-2 border-gold flex items-center justify-center bg-maroon-dark shadow-inner group-hover:scale-105 transition-transform">
+                        <svg class="w-8 h-8 text-gold" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 6C24 14 20 24 22 36C24 46 32 56 32 56C32 56 40 46 42 36C44 24 40 14 32 6Z" stroke="currentColor" stroke-width="2.2"></path>
+                            <path d="M16 24C22 24 28 30 32 42C36 30 42 24 48 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                            <path d="M12 36C20 36 27 42 32 54C37 42 44 36 52 36" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                            <circle cx="32" cy="18" r="2.5" fill="currentColor"></circle>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-xl sm:text-2xl font-bold tracking-wide gold-gradient-text leading-tight">
+                            સ્વાગત સાડી શો રૂમ
+                        </span>
+                        <span class="block text-[11px] sm:text-xs font-cinzel tracking-[0.2em] text-ivory/80 uppercase">
+                            Swagat Sarees Show Room
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-ivory">
+                    <a href="#home" class="hover:text-gold transition py-2">હોમ</a>
+                    <a href="#about" class="hover:text-gold transition py-2">અમારા વિશે</a>
+                    <a href="#collections" class="hover:text-gold transition py-2">ખાસ કલેક્શન</a>
+                    <a href="#why-us" class="hover:text-gold transition py-2">અમારી વિશેષતા</a>
+                    <a href="#testimonials" class="hover:text-gold transition py-2">ગ્રાહકોના અભિપ્રાય</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-full bg-gold text-maroon-dark font-bold hover:bg-gold-light transition shadow-md">
+                        મુલાકાત લો
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-lg text-gold hover:bg-maroon-light focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-maroon-dark border-t border-gold/20 px-4 pt-3 pb-6 space-y-2">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-lg text-ivory hover:bg-maroon hover:text-gold font-medium">હોમ (Home)</a>
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-lg text-ivory hover:bg-maroon hover:text-gold font-medium">અમારા વિશે (About Us)</a>
+            <a href="#collections" class="mobile-link block px-4 py-3 rounded-lg text-ivory hover:bg-maroon hover:text-gold font-medium">ખાસ કલેક્શન (Collections)</a>
+            <a href="#why-us" class="mobile-link block px-4 py-3 rounded-lg text-ivory hover:bg-maroon hover:text-gold font-medium">અમારી વિશેષતા (Why Us)</a>
+            <a href="#testimonials" class="mobile-link block px-4 py-3 rounded-lg text-ivory hover:bg-maroon hover:text-gold font-medium">ગ્રાહકોના અભિપ્રાય (Reviews)</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-lg bg-gold text-maroon-dark font-bold text-center mt-2">શોરૂમની મુલાકાત લો</a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="relative royal-pattern text-ivory overflow-hidden py-16 sm:py-24 lg:py-32">
+        <!-- Decorative Corner Motifs -->
+        <div class="absolute top-0 left-0 w-40 h-40 border-t-2 border-l-2 border-gold/25 rounded-tl-3xl m-4 sm:m-8 pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-40 h-40 border-b-2 border-r-2 border-gold/25 rounded-br-3xl m-4 sm:m-8 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-gold/50 bg-maroon-dark/80 text-gold text-xs sm:text-sm font-medium tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-gold mr-2 animate-pulse"></span>
+                        EST. 2000 • મોરબીનું ગૌરવ અને પરંપરા
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                        <span class="block gold-gradient-text pb-2">સ્વાગત સાડી શો રૂમ</span>
+                        <span class="block font-serif text-2xl sm:text-3xl lg:text-4xl text-ivory/95 font-normal mt-1">
+                            Swagat Sarees Show Room
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-ivory/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        ઈ.સ. ૨૦૦૦ થી ભારતીય સંસ્કૃતિ, રાજવી ઠાઠ અને અદભુત કારીગરીનો સંગમ. લગ્ન પ્રસંગ, તહેવારો અને ખાસ અવસરો માટે શુદ્ધ કાંજીવરમ, પાટણ પટોળા, ડિઝાઇનર અને બ્રાઇડલ સાડીઓનો ભવ્ય ખજાનો.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+                        <a href="#collections" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gold text-maroon-dark font-bold text-base hover:bg-gold-light transition shadow-xl flex items-center justify-center gap-2">
+                            <span>કલેક્શન જુઓ</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="https://wa.me/917016837641?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%20%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%BE%E0%AA%97%E0%AA%A4%20%E0%AA%B8%E0%AA%BE%E0%AA%A1%E0%AB%80%20%E0%AA%B6%E0%AB%8B%20%E0%AA%B0%E0%AB%82%E0%AA%AE!%20%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AB%87%20%E0%AA%A8%E0%AA%B5%E0%AA%BE%20%E0%AA%B8%E0%AA%BE%E0%AA%A1%E0%AB%80%20%E0%AA%95%E0%AA%B2%E0%AB%87%E0%AA%95%E0%AB%8D%E0%AA%B6%E0%AA%A8%20%E0%AA%B5%E0%AA%BF%E0%AA%B6%E0%AB%87%20%E0%AA%AE%E0%AA%BE%E0%AA%B9%E0%AA%BF%E0%AA%A4%E0%AB%80%20%E0%AA%9C%E0%AB%8B%E0%AA%88%E0%AA%8F%20%E0%AA%9B%E0%AB%87." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-xl border-2 border-gold text-gold font-semibold text-base hover:bg-gold/15 transition flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>WhatsApp પર સંપર્ક કરો</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Trust Highlights -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gold/20 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-gold font-serif">25+</p>
+                            <p class="text-xs sm:text-sm text-ivory/80">વર્ષોનો વિશ્વાસ</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-gold font-serif">100%</p>
+                            <p class="text-xs sm:text-sm text-ivory/80">શુદ્ધ સિલ્ક ગેરંટી</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-gold font-serif">10K+</p>
+                            <p class="text-xs sm:text-sm text-ivory/80">સંતુષ્ટ પરિવારો</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Outer Gold Frame -->
+                        <div class="rounded-t-full rounded-b-3xl p-3 border-2 border-gold/60 bg-maroon-dark/60 backdrop-blur-sm shadow-2xl">
+                            <div class="relative rounded-t-full rounded-b-2xl overflow-hidden aspect-[4/5] bg-maroon-light">
+                                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" onerror="this.src='https://placehold.co/800x1000/4A0E17/D4AF37?text=Swagat+Bridal+Silk'" alt="Royal Bridal Silk Saree - Swagat Sarees Show Room" class="w-full h-full object-cover object-center">
+                                <div class="absolute inset-0 bg-gradient-to-t from-maroon-dark via-transparent to-transparent opacity-80"></div>
+                                <div class="absolute bottom-5 left-5 right-5 text-center">
+                                    <span class="inline-block px-3 py-1 rounded-full bg-gold/90 text-maroon-dark text-xs font-bold mb-2">
+                                        Royal Bridal Heritage
+                                    </span>
+                                    <p class="text-ivory font-medium text-base">
+                                        પરંપરાગત અને આધુનિક ડિઝાઇનર સાડીઓનો સંગ્રહ
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge -->
+                        <div class="absolute -bottom-4 -left-4 sm:-left-6 bg-ivory text-maroon p-4 rounded-2xl shadow-xl border border-gold flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-full bg-maroon text-gold flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-gem"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-maroon/70 font-semibold uppercase tracking-wider">Since 2000</p>
+                                <p class="text-sm font-bold text-maroon">રવાપર રોડ, મોરબી</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT US SECTION (અમારા વિશે) -->
+    <section id="about" class="py-16 sm:py-24 bg-ivory relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Left Image Collage -->
+                <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+                    <div class="space-y-4">
+                        <div class="rounded-2xl overflow-hidden shadow-lg border border-gold/40 aspect-[3/4]">
+                            <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&amp;fit=crop&amp;w=700&amp;q=80" onerror="this.src='https://placehold.co/600x800/4A0E17/D4AF37?text=Kanjivaram+Weave'" alt="Traditional Silk Weaving" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-8">
+                        <div class="rounded-2xl overflow-hidden shadow-lg border border-gold/40 aspect-[3/4]">
+                            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&amp;fit=crop&amp;w=700&amp;q=80" onerror="this.src='https://placehold.co/600x800/681622/D4AF37?text=Bridal+Collection'" alt="Bridal Saree Elegance" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Story & Details -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="space-y-2">
+                        <span class="text-gold-dark font-cinzel text-sm font-bold tracking-[0.2em] uppercase">
+                            Our Heritage • અમારો વારસો
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-maroon leading-snug">
+                            અમારા વિશે — <span class="text-gold-dark">ઈ.સ. ૨૦૦૦ થી વિશ્વાસનું પ્રતીક</span>
+                        </h2>
+                        <div class="w-24 h-1 bg-gold rounded-full"></div>
+                    </div>
+
+                    <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
+                        મોરબીના હાર્દ સમાન <strong class="text-maroon">વસંત પ્લોટ-૩, રવાપર રોડ</strong> પર સ્થિત <strong>‘સ્વાગત સાડી શો રૂમ’</strong> છેલ્લા ૨૫ વર્ષથી વધુ સમયથી ગુજરાતી પરિવારોના શુભ પ્રસંગોની શોભા વધારી રહ્યું છે. ઈ.સ. ૨૦૦૦ માં શરૂ થયેલી અમારી આ સફર આજે શુદ્ધતા, ગુણવત્તા અને નવીનતમ ફેશનનો પર્યાય બની ગઈ છે.
+                    </p>
+
+                    <p class="text-base text-gray-700 leading-relaxed">
+                        અમે ભારતના વિવિધ પ્રાંતોના નિપુણ કારીગરો દ્વારા વણાયેલી અસલ <strong class="text-maroon">કાંજીવરમ સિલ્ક, પાટણ પટોળા, બનારસી, અને એક્સક્લુઝિવ બ્રાઇડલ ડિઝાઇનર સાડીઓ</strong> સીધી જ પસંદ કરીને આપના સુધી પહોંચાડીએ છીએ. લગ્નની ખરીદી હોય કે તહેવારની ઉજવણી, દરેક સ્ત્રીના વ્યક્તિત્વને નિખારે તેવું કલેક્શન અમારી વિશેષતા છે.
+                    </p>
+
+                    <!-- Feature Pills -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 rounded-xl bg-ivory-warm border border-gold/30 flex items-start gap-3">
+                            <i class="fa-solid fa-award text-gold-dark text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-maroon text-base">બ્રાઇડલ સ્પેશિયાલિસ્ટ</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">લગ્નના પાનેતર, ઘરચોળા અને હેવી બ્રાઇડલ સાડીઓ</p>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-ivory-warm border border-gold/30 flex items-start gap-3">
+                            <i class="fa-solid fa-hand-sparkles text-gold-dark text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-maroon text-base">હેન્ડપિક્ડ કલેક્શન</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">દરેક સાડીની ગુણવત્તા અને કારીગરીની ખાસ ચકાસણી</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. FEATURED COLLECTIONS SECTION (અમારું ખાસ કલેક્શન) -->
+    <section id="collections" class="py-16 sm:py-24 bg-ivory-warm border-y border-gold/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Heading -->
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-10">
+                <span class="text-gold-dark font-cinzel text-sm font-bold tracking-[0.2em] uppercase">
+                    Royal Curations • શાહી સંગ્રહ
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-maroon">
+                    અમારું ખાસ કલેક્શન
+                </h2>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    તમારા દરેક ખાસ પ્રસંગને યાદગાર બનાવવા માટે પસંદ કરેલી ઉત્કૃષ્ટ સાડીઓની શ્રેણી
+                </p>
+                <div class="w-24 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex items-center justify-start sm:justify-center overflow-x-auto no-scrollbar gap-2.5 sm:gap-3 pb-4 mb-8" id="category-tabs">
+                <!-- Category pills are rendered from data/catalog.json -->
+            </div>
+
+            <!-- Interactive Product Cards Grid -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Cards dynamically rendered via JS for clean filtering & modal trigger -->
+            </div>
+
+            <!-- Bottom Note -->
+            <div class="mt-12 text-center bg-ivory p-6 rounded-2xl border border-gold/40 max-w-3xl mx-auto shadow-sm">
+                <p class="text-maroon font-medium text-sm sm:text-base">
+                    <i class="fa-solid fa-sparkles text-gold-dark mr-2"></i>
+                    શોરૂમ પર ૧૦૦૦+ થી વધુ નવી ડિઝાઇન્સ ઉપલબ્ધ છે. વીડિયો કૉલ દ્વારા પણ આપ ઘરે બેઠા કલેક્શન જોઈ શકો છો!
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. WHY CHOOSE US SECTION (શા માટે સ્વાગત સાડી શો રૂમ?) -->
+    <section id="why-us" class="py-16 sm:py-24 royal-pattern text-ivory">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+                <span class="text-gold font-cinzel text-sm font-bold tracking-[0.2em] uppercase">
+                    The Swagat Promise
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-bold gold-gradient-text">
+                    શા માટે સ્વાગત સાડી શો રૂમ?
+                </h2>
+                <p class="text-ivory/80 text-sm sm:text-base">
+                    ગુણવત્તા, પારદર્શિતા અને ગ્રાહક સંતોષ એ જ અમારી સાચી ઓળખ છે
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Pillar 1 -->
+                <div class="p-7 rounded-2xl bg-maroon-dark/80 border border-gold/35 hover:border-gold transition duration-300 text-center space-y-4">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-gold/15 border border-gold/50 flex items-center justify-center text-gold text-2xl">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gold-light">૧૦૦% શુદ્ધ સિલ્ક ગેરંટી</h3>
+                    <p class="text-sm text-ivory/80 leading-relaxed">
+                        અસલી સિલ્ક માર્ક પ્રમાણિત કાંજીવરમ, પટોળા અને બનારસી સાડીઓની સંપૂર્ણ ખાતરી.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="p-7 rounded-2xl bg-maroon-dark/80 border border-gold/35 hover:border-gold transition duration-300 text-center space-y-4">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-gold/15 border border-gold/50 flex items-center justify-center text-gold text-2xl">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gold-light">૨૫+ વર્ષોનો અતૂટ વિશ્વાસ</h3>
+                    <p class="text-sm text-ivory/80 leading-relaxed">
+                        ઈ.સ. ૨૦૦૦ થી મોરબી અને સૌરાષ્ટ્રના હજારો પરિવારોની પ્રથમ પસંદગી અને વિશ્વાસપાત્ર નામ.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="p-7 rounded-2xl bg-maroon-dark/80 border border-gold/35 hover:border-gold transition duration-300 text-center space-y-4">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-gold/15 border border-gold/50 flex items-center justify-center text-gold text-2xl">
+                        <i class="fa-solid fa-ring"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gold-light">એક્સક્લુઝિવ બ્રાઇડલ કલેક્શન</h3>
+                    <p class="text-sm text-ivory/80 leading-relaxed">
+                        નવવધૂ માટે પાનેતર, ઘરચોળા, રિસેપ્શન અને લગ્ન પ્રસંગના આખા પરિવાર માટે ખાસ વેરાયટી.
+                    </p>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="p-7 rounded-2xl bg-maroon-dark/80 border border-gold/35 hover:border-gold transition duration-300 text-center space-y-4">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-gold/15 border border-gold/50 flex items-center justify-center text-gold text-2xl">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gold-light">પર્સનલાઇઝ્ડ સ્ટાઇલિંગ સહાય</h3>
+                    <p class="text-sm text-ivory/80 leading-relaxed">
+                        તમારા પ્રસંગ અને પસંદગી મુજબ શ્રેષ્ઠ રંગ, ફેબ્રિક અને ડિઝાઇન પસંદ કરવામાં અમારી ટીમનું માર્ગદર્શન.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CUSTOMER TESTIMONIALS SECTION -->
+    <section id="testimonials" class="py-16 sm:py-24 bg-ivory">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+                <span class="text-gold-dark font-cinzel text-sm font-bold tracking-[0.2em] uppercase">
+                    Client Love • સંતુષ્ટ ગ્રાહકો
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-maroon">
+                    અમારા ગ્રાહકોના અભિપ્રાય
+                </h2>
+                <div class="w-24 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="p-7 rounded-2xl bg-ivory-warm gold-border-frame flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-gold text-sm gap-1">
+                           <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 text-sm sm:text-base italic leading-relaxed">
+                            "મારી દીકરીના લગ્નની સંપૂર્ણ સાડીઓની ખરીદી અમે સ્વાગત સાડી શો રૂમમાંથી જ કરી. કાંજીવરમ અને બ્રાઇડલ પાનેતરનું કલેક્શન અદભુત છે અને સ્ટાફનો સ્વભાવ ખૂબ જ સહકારભર્યો છે."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gold/25">
+                        <div class="w-10 h-10 rounded-full bg-maroon text-gold flex items-center justify-center font-bold">
+                            હે
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-maroon text-sm">હેતલબેન પટેલ</h4>
+                            <p class="text-xs text-gray-500">રવાપર રોડ, મોરબી</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="p-7 rounded-2xl bg-ivory-warm gold-border-frame flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-gold text-sm gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 text-sm sm:text-base italic leading-relaxed">
+                            "છેલ્લા ૧૫ વર્ષથી અમારા પરિવારમાં કોઈ પણ શુભ પ્રસંગ હોય એટલે સ્વાગત સાડી શો રૂમ પહેલી પસંદ રહે છે. અહીંની પટોળા અને ડિઝાઇનર સાડીઓની ગુણવત્તા બેજોડ છે."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gold/25">
+                        <div class="w-10 h-10 rounded-full bg-maroon text-gold flex items-center justify-center font-bold">
+                            નિ
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-maroon text-sm">નિરાલીબેન શાહ</h4>
+                            <p class="text-xs text-gray-500">શનાળા રોડ, મોરબી</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="p-7 rounded-2xl bg-ivory-warm gold-border-frame flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-gold text-sm gap-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 text-sm sm:text-base italic leading-relaxed">
+                            "વ્યાજબી ભાવ અને પ્રીમિયમ કલેક્શનનો શ્રેષ્ઠ સંગમ. બ્રાઇડલ સાડી માટે અમને જેવી ડિઝાઇન જોઈતી હતી તેવી જ અહીં મળી ગઈ. ખૂબ ખૂબ આભાર!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gold/25">
+                        <div class="w-10 h-10 rounded-full bg-maroon text-gold flex items-center justify-center font-bold">
+                            કૃ
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-maroon text-sm">કૃપાલીબેન અઘારા</h4>
+                            <p class="text-xs text-gray-500">મોરબી</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SHOWROOM VISIT & CONTACT SECTION (શોરૂમની મુલાકાત લો) -->
+    <section id="contact" class="py-16 sm:py-24 bg-ivory-warm border-t border-gold/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+                <span class="text-gold-dark font-cinzel text-sm font-bold tracking-[0.2em] uppercase">
+                    Visit Our Showroom • સંપર્ક અને સરનામું
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-maroon">
+                    શોરૂમની મુલાકાત લો
+                </h2>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    અમારા નવીનતમ કલેક્શનનો પ્રત્યક્ષ અનુભવ કરવા માટે આજે જ પધારો
+                </p>
+                <div class="w-24 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+
+                <!-- Left Column: Showroom Details Card -->
+                <div class="lg:col-span-6 bg-maroon text-ivory rounded-3xl p-8 sm:p-10 shadow-2xl border border-gold/40 flex flex-col justify-between space-y-8">
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-2xl sm:text-3xl font-bold gold-gradient-text">સ્વાગત સાડી શો રૂમ</h3>
+                            <p class="text-xs font-cinzel tracking-widest text-ivory/75 uppercase mt-1">Swagat Sarees Show Room (Est. 2000)</p>
+                        </div>
+
+                        <div class="space-y-5 text-sm sm:text-base">
+                            <!-- Address -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-gold/15 border border-gold/40 flex items-center justify-center text-gold shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gold-light">શોરૂમનું સરનામું (Address)</h4>
+                                    <p class="text-ivory/90 mt-1 leading-relaxed">
+                                        વસંત પ્લોટ-૩, રવાપર રોડ, મોરબી, ગુજરાત<br>
+                                        <span class="text-xs text-ivory/70">Vasant Plot-3, Ravapar Road, Morbi, Gujarat</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Phone & WhatsApp -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-gold/15 border border-gold/40 flex items-center justify-center text-gold shrink-0 mt-0.5">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gold-light">ફોન અને WhatsApp</h4>
+                                    <p class="mt-1">
+                                        <a href="tel:+917016837641" class="text-ivory hover:text-gold font-semibold text-lg transition" target="_blank" rel="noopener noreferrer">
+                                            +91 70168 37641
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Timings -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-gold/15 border border-gold/40 flex items-center justify-center text-gold shrink-0 mt-0.5">
+                                    <i class="fa-regular fa-clock text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gold-light">શોરૂમનો સમય (Timings)</h4>
+                                    <p class="text-ivory/90 mt-1">
+                                        સવારે ૧૦:૦૦ થી રાત્રે ૮:૩૦ સુધી (10:00 AM - 8:30 PM)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Instagram -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-gold/15 border border-gold/40 flex items-center justify-center text-gold shrink-0 mt-0.5">
+                                    <i class="fa-brands fa-instagram text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gold-light">Instagram પર જોડાઓ</h4>
+                                    <p class="mt-1">
+                                        <a href="https://instagram.com/SWAGAT_SAREES_SHOW_ROOM" target="_blank" rel="noopener noreferrer" class="text-gold hover:underline font-medium">
+                                            @SWAGAT_SAREES_SHOW_ROOM
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Map & Direct Call Actions -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 border-t border-gold/25">
+                        <a href="https://maps.google.com/?q=Vasant+Plot-3,+Ravapar+Road,+Morbi,+Gujarat" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-gold text-maroon-dark font-bold text-sm text-center hover:bg-gold-light transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span>Google Map લોકેશન</span>
+                        </a>
+                        <a href="tel:+917016837641" class="px-5 py-3 rounded-xl border border-gold text-gold font-semibold text-sm text-center hover:bg-gold/15 transition flex items-center justify-center gap-2" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span>હમણાં કૉલ કરો</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Appointment / Inquiry Form -->
+                <div class="lg:col-span-6 bg-ivory rounded-3xl p-8 sm:p-10 gold-border-frame">
+                    <h3 class="text-2xl font-bold text-maroon mb-2">
+                        એપોઇન્ટમેન્ટ અથવા ઇન્ક્વાયરી કરો
+                    </h3>
+                    <p class="text-sm text-gray-600 mb-6">
+                        બ્રાઇડલ શોપિંગ, વીડિયો કૉલ સિલેક્શન અથવા કોઈ પણ સાડીની પૂછપરછ માટે નીચેની વિગતો ભરો:
+                    </p>
+
+                    <form id="inquiry-form" class="space-y-4">
+                        <div>
+                            <label for="customer-name" class="block text-sm font-semibold text-maroon mb-1">આપનું પૂરું નામ *</label>
+                            <input type="text" id="customer-name" required="" placeholder="દા.ત. પ્રિયાબેન પટેલ" class="w-full px-4 py-3 rounded-xl bg-ivory-warm border border-gold/40 focus:outline-none focus:border-maroon text-gray-800">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="customer-phone" class="block text-sm font-semibold text-maroon mb-1">મોબાઇલ / WhatsApp નંબર *</label>
+                                <input type="tel" id="customer-phone" required="" placeholder="દા.ત. 98765 43210" class="w-full px-4 py-3 rounded-xl bg-ivory-warm border border-gold/40 focus:outline-none focus:border-maroon text-gray-800">
+                            </div>
+                            <div>
+                                <label for="occasion-type" class="block text-sm font-semibold text-maroon mb-1">પસંદગીની કેટેગરી</label>
+                                <select id="occasion-type" class="w-full px-4 py-3 rounded-xl bg-ivory-warm border border-gold/40 focus:outline-none focus:border-maroon text-gray-800">
+                                    <option value="બ્રાઇડલ અને લગ્ન કલેક્શન">બ્રાઇડલ અને લગ્ન કલેક્શન</option>
+                                    <option value="કાંજીવરમ સિલ્ક સાડી">કાંજીવરમ સિલ્ક સાડી</option>
+                                    <option value="પાટણ પટોળા સાડી">પાટણ પટોળા સાડી</option>
+                                    <option value="ડિઝાઇનર અને ફેન્સી સાડી">ડિઝાઇનર અને ફેન્સી સાડી</option>
+                                    <option value="વીડિયો કૉલ શોપિંગ એપોઇન્ટમેન્ટ">વીડિયો કૉલ શોપિંગ એપોઇન્ટમેન્ટ</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="visit-date" class="block text-sm font-semibold text-maroon mb-1">મુલાકાતની સંભવિત તારીખ (વૈકલ્પિક)</label>
+                            <input type="date" id="visit-date" class="w-full px-4 py-3 rounded-xl bg-ivory-warm border border-gold/40 focus:outline-none focus:border-maroon text-gray-800">
+                        </div>
+
+                        <div>
+                            <label for="customer-message" class="block text-sm font-semibold text-maroon mb-1">તમારો સંદેશ</label>
+                            <textarea id="customer-message" rows="3" placeholder="તમારી પસંદગી અથવા પ્રશ્ન અહીં લખો..." class="w-full px-4 py-3 rounded-xl bg-ivory-warm border border-gold/40 focus:outline-none focus:border-maroon text-gray-800"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl bg-maroon text-gold font-bold text-base hover:bg-maroon-light transition shadow-lg flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>WhatsApp પર ઇન્ક્વાયરી મોકલો</span>
+                        </button>
+                    </form>
+
+                    <!-- Inline Confirmation Message Box (No alert()) -->
+                    <div id="form-feedback" class="hidden mt-4 p-4 rounded-xl bg-green-50 border border-green-300 text-green-900 text-sm">
+                        <p class="font-bold"><i class="fa-solid fa-circle-check text-green-600 mr-1.5"></i> તમારી વિગતો તૈયાર છે!</p>
+                        <p class="mt-1">અમે તમને સીધા WhatsApp પર લઈ જઈ રહ્યા છીએ જેથી અમારી ટીમ તરત જ તમારો સંપર્ક કરી શકે.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-maroon-dark text-ivory/80 border-t border-gold/30 pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 pb-8 border-b border-gold/20 text-center md:text-left">
+                <div>
+                    <h3 class="text-2xl font-bold gold-gradient-text">સ્વાગત સાડી શો રૂમ</h3>
+                    <p class="text-xs font-cinzel tracking-widest text-ivory/70 uppercase mt-1">Swagat Sarees Show Room • Since 2000</p>
+                    <p class="text-sm text-ivory/75 mt-2">વસંત પ્લોટ-૩, રવાપર રોડ, મોરબી, ગુજરાત | મો: 70168 37641</p>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <a href="https://wa.me/917016837641" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-11 h-11 rounded-full bg-maroon border border-gold/50 flex items-center justify-center text-gold hover:bg-gold hover:text-maroon-dark transition">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                    </a>
+                    <a href="https://instagram.com/SWAGAT_SAREES_SHOW_ROOM" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-11 h-11 rounded-full bg-maroon border border-gold/50 flex items-center justify-center text-gold hover:bg-gold hover:text-maroon-dark transition">
+                        <i class="fa-brands fa-instagram text-xl"></i>
+                    </a>
+                    <a href="tel:+917016837641" aria-label="Call" class="w-11 h-11 rounded-full bg-maroon border border-gold/50 flex items-center justify-center text-gold hover:bg-gold hover:text-maroon-dark transition" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-phone text-lg"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-ivory/60 gap-2">
+                <p>© 2000 - 2026 સ્વાગત સાડી શો રૂમ (Swagat Sarees Show Room). સર્વ હક સ્વાધીન.</p>
+                <p>Tradition Woven With Trust in Morbi, Gujarat</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Button -->
+    <a href="https://wa.me/917016837641?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%20%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%BE%E0%AA%97%E0%AA%A4%20%E0%AA%B8%E0%AA%BE%E0%AA%A1%E0%AB%80%20%E0%AA%B6%E0%AB%8B%20%E0%AA%B0%E0%AB%82%E0%AA%AE!" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-3xl hover:scale-110 transition-transform border-2 border-white">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Quick Product Inquiry Modal (Custom UI Modal instead of alert/prompt) -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-ivory rounded-3xl max-w-md w-full p-6 sm:p-8 border-2 border-gold shadow-2xl relative animate-fadeIn">
+            <button id="close-modal-btn" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-maroon/10 text-maroon hover:bg-maroon hover:text-gold flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="space-y-4">
+                <span id="modal-tag" class="inline-block px-3 py-1 rounded-full bg-maroon text-gold text-xs font-semibold">
+                    Royal Collection
+                </span>
+                <h3 id="modal-title" class="text-2xl font-bold text-maroon">
+                    Saree Title
+                </h3>
+                <p id="modal-fabric" class="text-sm text-gray-600">
+                    Fabric Details
+                </p>
+
+                <div class="p-4 rounded-xl bg-ivory-warm border border-gold/35 text-sm text-gray-700 space-y-1">
+                    <p><i class="fa-solid fa-check text-gold-dark mr-1.5"></i> ૧૦૦% ઓરિજિનલ ક્વોલિટી ગેરંટી</p>
+                    <p><i class="fa-solid fa-check text-gold-dark mr-1.5"></i> નવા કલર અને ડિઝાઇન ફોટા WhatsApp પર મેળવો</p>
+                </div>
+
+                <div>
+                    <label for="modal-user-name" class="block text-xs font-bold text-maroon uppercase mb-1">આપનું નામ (વૈકલ્પિક)</label>
+                    <input type="text" id="modal-user-name" placeholder="તમારું નામ લખો..." class="w-full px-4 py-2.5 rounded-xl bg-ivory-warm border border-gold/40 focus:outline-none focus:border-maroon text-sm">
+                </div>
+
+                <a id="modal-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 rounded-xl bg-maroon text-gold font-bold text-sm hover:bg-maroon-light transition shadow-md flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>WhatsApp પર ફોટા અને કિંમત પૂછો</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Offline copy of the catalog: used only when the page is opened straight
+         from disk, where the browser refuses to read data/catalog.json -->
+    <script id="catalog-seed" type="application/json">
+{
+  "categories": [
+    { "id": "kanjivaram", "label": "કાંજીવરમ" },
+    { "id": "patola", "label": "પાટણ પટોળા" },
+    { "id": "designer", "label": "ડિઝાઇનર સાડી" },
+    { "id": "bridal", "label": "ફેન્સી અને બ્રાઇડલ" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category": "kanjivaram",
+      "title": "શુદ્ધ કાંજીવરમ સિલ્ક સાડી",
+      "englishTitle": "Pure Kanjivaram Silk Saree",
+      "fabric": "પ્યોર મલબેરી સિલ્ક અને અસલી ગોલ્ડન જરી બોર્ડર",
+      "occasion": "લગ્ન અને શુભ પ્રસંગ",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 2,
+      "category": "patola",
+      "title": "રાજવી પાટણ પટોળા સિલ્ક",
+      "englishTitle": "Patola Silk Saree",
+      "fabric": "પરંપરાગત ડબલ ઇકત વણાટ અને રિચ પલ્લુ",
+      "occasion": "પરંપરાગત અને તહેવાર",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 3,
+      "category": "designer",
+      "title": "આર્ટ ડિઝાઇનર હેન્ડવર્ક સાડી",
+      "englishTitle": "Art Designer Saree",
+      "fabric": "પ્રીમિયમ ઓર્ગેન્ઝા / ટિશ્યુ સિલ્ક સાથે ઝરદોશી વર્ક",
+      "occasion": "રિસેપ્શન અને પાર્ટી વેર",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 4,
+      "category": "bridal",
+      "title": "રોયલ બ્રાઇડલ પાનેતર અને ઘરચોળા",
+      "englishTitle": "Fancy & Bridal Collection",
+      "fabric": "હેવી બાંધણી, ગજી સિલ્ક અને બ્રાઇડલ એમ્બ્રોઇડરી",
+      "occasion": "બ્રાઇડલ વેડિંગ ટ્રુસો",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 5,
+      "category": "kanjivaram",
+      "title": "મરૂન એન્ડ ગોલ્ડ ટેમ્પલ બોર્ડર કાંજીવરમ",
+      "englishTitle": "Temple Border Kanjivaram",
+      "fabric": "હેન્ડલૂમ પ્યોર સિલ્ક અને એન્ટિક કોપર-ગોલ્ડ જરી",
+      "occasion": "બ્રાઇડલ અને ફેસ્ટિવ",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1610030469668-8e9f641aaf27?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 6,
+      "category": "patola",
+      "title": "ગુજરાતી હેરિટેજ નવરત્ન પટોળા",
+      "englishTitle": "Navratna Heritage Patola",
+      "fabric": "શુદ્ધ રેશમ અને પરંપરાગત હાથી-પોપટ ભાત",
+      "occasion": "લગ્ન અને ખાસ અવસર",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1618901185975-d59f7091bcfe?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 7,
+      "category": "designer",
+      "title": "પેસ્ટલ શેડ સ્ટોન એન્ડ કટદાના સાડી",
+      "englishTitle": "Pastel Cutdana Designer Saree",
+      "fabric": "સોફ્ટ શિફોન અને પ્યોર ક્રેપ સિલ્ક",
+      "occasion": "સંગીત અને કોકટેલ પાર્ટી",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1609357605129-26f69add5d6e?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 8,
+      "category": "bridal",
+      "title": "મહારાણી વેલ્વેટ અને સિલ્ક બ્રાઇડલ સાડી",
+      "englishTitle": "Maharani Bridal Edition",
+      "fabric": "બનારસી બ્રોકેડ અને રિચ જરી-રેશમ વર્ક",
+      "occasion": "નવવધૂ ખાસ સંગ્રહ",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1631233859262-0d7b12ea7d4c?auto=format&fit=crop&w=700&q=80"
+    }
+  ]
+}
+    </script>
+
+    <!-- Catalog rendering, filtering, modal & WhatsApp integration -->
+    <script>
+        /* ------------------------------------------------------------------
+           Swagat Sarees Show Room - site script
+           Products and categories live in data/catalog.json and are edited
+           from admin.html. If this page is opened directly from disk
+           (file:///...) the browser blocks reading that file, so the copy
+           embedded in #catalog-seed is used instead.
+        ------------------------------------------------------------------ */
+
+        const CATALOG_URL = 'data/catalog.json';
+        const WHATSAPP_NUMBER = '917016837641';
+
+        // Shown when a photo is missing or fails to load (no external service needed)
+        const PLACEHOLDER_IMAGE = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">' +
+            '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+            '<stop offset="0%" stop-color="#4A0E17"/><stop offset="100%" stop-color="#681622"/>' +
+            '</linearGradient></defs>' +
+            '<rect width="600" height="750" fill="url(#g)"/>' +
+            '<rect x="22" y="22" width="556" height="706" fill="none" stroke="#D4AF37" stroke-width="2" opacity="0.5"/>' +
+            '<path d="M300 250c-28 28-42 64-35 106 8 36 35 67 35 67s27-31 35-67c7-42-7-78-35-106z" fill="none" stroke="#D4AF37" stroke-width="3" opacity="0.85"/>' +
+            '<path d="M196 330c33 0 66 33 104 100 38-67 71-100 104-100" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" opacity="0.6"/>' +
+            '<text x="300" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="4" fill="#D4AF37">SWAGAT SAREES</text>' +
+            '<text x="300" y="558" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#E8CC6B" opacity="0.7">Photo coming soon</text>' +
+            '</svg>');
+
+        let catalog = { categories: [], products: [] };
+        let activeCategory = 'all';
+        let currentSelectedProduct = null;
+
+        const productsGrid = document.getElementById('products-grid');
+        const categoryTabs = document.getElementById('category-tabs');
+        const productModal = document.getElementById('product-modal');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const modalTag = document.getElementById('modal-tag');
+        const modalTitle = document.getElementById('modal-title');
+        const modalFabric = document.getElementById('modal-fabric');
+        const modalUserName = document.getElementById('modal-user-name');
+        const modalWhatsappLink = document.getElementById('modal-whatsapp-link');
+
+        function escapeHtml(value) {
+            return String(value == null ? '' : value)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function categoryLabel(id) {
+            const found = catalog.categories.find(c => c.id === id);
+            return found ? found.label : id;
+        }
+
+        // ---------------------------------------------------------------- load
+        async function loadCatalog() {
+            try {
+                const res = await fetch(CATALOG_URL + '?v=' + Date.now(), { cache: 'no-store' });
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                catalog = await res.json();
+            } catch (err) {
+                const seed = document.getElementById('catalog-seed');
+                catalog = seed ? JSON.parse(seed.textContent) : { categories: [], products: [] };
+            }
+            if (!Array.isArray(catalog.categories)) catalog.categories = [];
+            if (!Array.isArray(catalog.products)) catalog.products = [];
+            renderCategoryTabs();
+            renderProducts(activeCategory);
+        }
+
+        // ------------------------------------------------------- category tabs
+        function renderCategoryTabs() {
+            const tabs = [{ id: 'all', label: 'બધું કલેક્શન (All)' }].concat(catalog.categories);
+            categoryTabs.innerHTML = '';
+
+            tabs.forEach(tab => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.setAttribute('data-category', tab.id);
+                btn.className = 'filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold transition border';
+                btn.textContent = tab.label;
+                btn.addEventListener('click', () => {
+                    activeCategory = tab.id;
+                    paintActiveTab();
+                    renderProducts(activeCategory);
+                });
+                categoryTabs.appendChild(btn);
+            });
+
+            paintActiveTab();
+        }
+
+        function paintActiveTab() {
+            categoryTabs.querySelectorAll('.filter-btn').forEach(btn => {
+                const isActive = btn.getAttribute('data-category') === activeCategory;
+                btn.classList.toggle('bg-maroon', isActive);
+                btn.classList.toggle('text-gold', isActive);
+                btn.classList.toggle('shadow-md', isActive);
+                btn.classList.toggle('border-maroon', isActive);
+                btn.classList.toggle('bg-ivory', !isActive);
+                btn.classList.toggle('text-maroon', !isActive);
+                btn.classList.toggle('hover:bg-maroon/10', !isActive);
+                btn.classList.toggle('border-gold/50', !isActive);
+            });
+        }
+
+        // ----------------------------------------------------------- the cards
+        function renderProducts(filterCategory) {
+            productsGrid.innerHTML = '';
+
+            const filtered = (filterCategory === 'all' || !filterCategory)
+                ? catalog.products
+                : catalog.products.filter(item => item.category === filterCategory);
+
+            if (!filtered.length) {
+                const empty = document.createElement('div');
+                empty.className = 'col-span-full text-center py-12 text-maroon/70';
+                empty.innerHTML = '<i class="fa-solid fa-box-open text-3xl text-gold-dark mb-3 block"></i>' +
+                    '<p class="font-medium">આ કેટેગરીમાં હાલ કોઈ સાડી ઉમેરેલી નથી. નવા કલેક્શન માટે અમને WhatsApp પર સંપર્ક કરો.</p>';
+                productsGrid.appendChild(empty);
+                return;
+            }
+
+            filtered.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'saree-card bg-ivory rounded-2xl overflow-hidden gold-border-frame flex flex-col justify-between';
+
+                const priceBlock = item.price
+                    ? '<p class="text-sm font-bold text-gold-dark pt-1">' + escapeHtml(item.price) + '</p>'
+                    : '';
+
+                card.innerHTML = `
+                    <div>
+                        <div class="relative aspect-[4/5] overflow-hidden bg-maroon-light">
+                            <img
+                                src="${escapeHtml(item.image || PLACEHOLDER_IMAGE)}"
+                                alt="${escapeHtml(item.title)}"
+                                loading="lazy"
+                                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                            >
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-maroon/90 text-gold text-xs font-semibold border border-gold/40">
+                                ${escapeHtml(categoryLabel(item.category))}
+                            </span>
+                            ${item.occasion ? `<span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-ivory/95 text-maroon text-[11px] font-bold shadow">${escapeHtml(item.occasion)}</span>` : ''}
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <p class="text-[11px] font-cinzel uppercase tracking-wider text-gold-dark font-bold">
+                                ${escapeHtml(item.englishTitle || '')}
+                            </p>
+                            <h3 class="text-lg font-bold text-maroon leading-snug">
+                                ${escapeHtml(item.title)}
+                            </h3>
+                            ${item.fabric ? `<p class="text-xs text-gray-600 leading-relaxed"><strong class="text-maroon/80">ફેબ્રિક:</strong> ${escapeHtml(item.fabric)}</p>` : ''}
+                            ${priceBlock}
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-1">
+                        <button
+                            type="button"
+                            data-inquiry-id="${escapeHtml(item.id)}"
+                            class="w-full py-3 px-4 rounded-xl bg-maroon text-gold font-semibold text-sm hover:bg-maroon-light transition flex items-center justify-center gap-2 shadow-sm"
+                        >
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>WhatsApp પર પૂછપરછ કરો</span>
+                        </button>
+                    </div>
+                `;
+
+                const img = card.querySelector('img');
+                img.addEventListener('error', () => {
+                    if (img.dataset.fallbackDone) return;
+                    img.dataset.fallbackDone = '1';
+                    img.src = PLACEHOLDER_IMAGE;
+                });
+
+                card.querySelector('[data-inquiry-id]').addEventListener('click', () => openInquiryModal(item.id));
+                productsGrid.appendChild(card);
+            });
+        }
+
+        // --------------------------------------------------------------- modal
+        function updateModalWhatsAppHref() {
+            if (!currentSelectedProduct) return;
+            const userName = modalUserName.value.trim();
+            const greeting = userName
+                ? `નમસ્તે સ્વાગત સાડી શો રૂમ! હું ${userName} વાત કરું છું.`
+                : `નમસ્તે સ્વાગત સાડી શો રૂમ!`;
+            const message = `${greeting} મને "${currentSelectedProduct.title}" (${currentSelectedProduct.englishTitle || ''}) કલેક્શનના ફોટા અને કિંમત વિશે માહિતી જોઈએ છે.`;
+            modalWhatsappLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        }
+
+        window.openInquiryModal = function (productId) {
+            const product = catalog.products.find(p => String(p.id) === String(productId));
+            if (!product) return;
+
+            currentSelectedProduct = product;
+            modalTag.textContent = categoryLabel(product.category) + (product.occasion ? ' • ' + product.occasion : '');
+            modalTitle.textContent = product.title;
+            modalFabric.textContent = product.fabric ? 'ફેબ્રિક અને કારીગરી: ' + product.fabric : '';
+            modalUserName.value = '';
+            updateModalWhatsAppHref();
+
+            productModal.classList.remove('hidden');
+        };
+
+        modalUserName.addEventListener('input', updateModalWhatsAppHref);
+
+        closeModalBtn.addEventListener('click', () => {
+            productModal.classList.add('hidden');
+        });
+
+        productModal.addEventListener('click', (e) => {
+            if (e.target === productModal) {
+                productModal.classList.add('hidden');
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') productModal.classList.add('hidden');
+        });
+
+        // ------------------------------------------------------- mobile navbar
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // ------------------------------------------- inquiry form -> WhatsApp
+        const inquiryForm = document.getElementById('inquiry-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        inquiryForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('customer-name').value.trim();
+            const phone = document.getElementById('customer-phone').value.trim();
+            const category = document.getElementById('occasion-type').value;
+            const date = document.getElementById('visit-date').value;
+            const msg = document.getElementById('customer-message').value.trim();
+
+            let waText = `નમસ્તે સ્વાગત સાડી શો રૂમ!\n`;
+            waText += `નામ: ${name}\n`;
+            waText += `મોબાઇલ નંબર: ${phone}\n`;
+            waText += `પસંદગી: ${category}\n`;
+            if (date) waText += `મુલાકાતની તારીખ: ${date}\n`;
+            if (msg) waText += `સંદેશ: ${msg}`;
+
+            formFeedback.classList.remove('hidden');
+
+            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+
+        // ---------------------------------------------------------------- init
+        loadCatalog();
+    </script>
+
+</body></html>
