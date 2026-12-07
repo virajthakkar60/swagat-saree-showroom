@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Admin | સ્વાગત સાડી શો રૂમ</title>
+    <title>Admin | Swagat Sarees Show Room</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Noto+Sans+Gujarati:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -21,7 +21,6 @@
                         ivory:  { DEFAULT: '#FDFBF7', warm: '#F5EFE6' }
                     },
                     fontFamily: {
-                        gujarati: ['"Noto Sans Gujarati"', 'sans-serif'],
                         cinzel: ['"Cinzel"', 'serif']
                     }
                 }
@@ -29,7 +28,7 @@
         }
     </script>
     <style>
-        body { font-family: 'Noto Sans Gujarati', sans-serif; background-color: #F5EFE6; color: #2A1215; }
+        body { font-family: 'Jost', system-ui, sans-serif; background-color: #F5EFE6; color: #2A1215; }
         .field { width: 100%; padding: 0.65rem 0.9rem; border-radius: 0.75rem; background: #FDFBF7;
                  border: 1px solid rgba(212,175,55,0.45); outline: none; }
         .field:focus { border-color: #4A0E17; }
@@ -55,16 +54,16 @@
                 <i class="fa-solid fa-gem"></i>
             </div>
             <div>
-                <h1 class="text-lg font-bold text-gold leading-tight">સ્વાગત સાડી શો રૂમ — Admin</h1>
+                <h1 class="text-lg font-bold text-gold leading-tight">Swagat Sarees — Admin</h1>
                 <p class="text-[11px] font-cinzel tracking-[0.18em] uppercase text-ivory/70">Catalog Manager</p>
             </div>
         </div>
         <div class="flex items-center gap-2">
             <span id="status-pill" class="text-xs px-3 py-1.5 rounded-full border border-gold/40 bg-maroon-dark text-ivory/80">
-                <i class="fa-solid fa-plug-circle-xmark mr-1 text-gold"></i> કનેક્ટ નથી
+                <i class="fa-solid fa-plug-circle-xmark mr-1 text-gold"></i> Not connected
             </span>
             <a href="index.html" target="_blank" rel="noopener" class="btn btn-ghost text-sm !text-gold !border-gold/50 !bg-maroon-dark">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i> સાઇટ જુઓ
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> View site
             </a>
         </div>
     </div>
@@ -75,15 +74,14 @@
     <!-- ======================= CONNECTION ======================= -->
     <section class="bg-ivory rounded-2xl border border-gold/40 shadow-sm overflow-hidden">
         <button id="conn-toggle" type="button" class="w-full flex items-center justify-between px-5 py-4 text-left">
-            <span class="font-bold text-maroon"><i class="fa-brands fa-github mr-2"></i>GitHub કનેક્શન સેટિંગ્સ</span>
+            <span class="font-bold text-maroon"><i class="fa-brands fa-github mr-2"></i>GitHub connection settings</span>
             <i id="conn-chevron" class="fa-solid fa-chevron-down text-maroon/60"></i>
         </button>
 
         <div id="conn-body" class="px-5 pb-5 space-y-4 border-t border-gold/25 pt-4">
             <p class="text-xs text-gray-600 leading-relaxed bg-ivory-warm p-3 rounded-xl border border-gold/30">
                 <i class="fa-solid fa-shield-halved text-gold-dark mr-1"></i>
-                તમારું GitHub ટોકન ફક્ત <strong>આ બ્રાઉઝરમાં</strong> સેવ થાય છે (localStorage) — તે વેબસાઇટ પર કે બીજે ક્યાંય અપલોડ થતું નથી.
-                Token stays in this browser only; it is never uploaded anywhere.
+                Your GitHub token is saved <strong>in this browser only</strong> (localStorage) — it is never uploaded to the website or anywhere else.
             </p>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -107,10 +105,10 @@
 
             <div class="flex flex-wrap gap-3">
                 <button id="btn-connect" type="button" class="btn btn-primary">
-                    <i class="fa-solid fa-link"></i> કનેક્ટ કરો અને કેટલોગ લાવો
+                    <i class="fa-solid fa-link"></i> Connect &amp; load catalogue
                 </button>
                 <button id="btn-forget" type="button" class="btn btn-ghost">
-                    <i class="fa-solid fa-eraser"></i> ટોકન ભૂલી જાઓ
+                    <i class="fa-solid fa-eraser"></i> Forget token
                 </button>
             </div>
         </div>
@@ -120,21 +118,21 @@
     <section class="flex flex-wrap items-center justify-between gap-3">
         <div class="flex flex-wrap items-center gap-2">
             <button id="btn-add" type="button" class="btn btn-gold">
-                <i class="fa-solid fa-plus"></i> નવી સાડી ઉમેરો
+                <i class="fa-solid fa-plus"></i> Add new saree
             </button>
             <button id="btn-categories" type="button" class="btn btn-ghost">
-                <i class="fa-solid fa-tags"></i> કેટેગરી મેનેજ કરો
+                <i class="fa-solid fa-tags"></i> Manage categories
             </button>
         </div>
         <div class="flex flex-wrap items-center gap-2">
             <span id="dirty-flag" class="hidden text-xs font-semibold text-amber-700 bg-amber-50 border border-amber-300 px-3 py-1.5 rounded-full">
-                <i class="fa-solid fa-circle-exclamation mr-1"></i> સેવ કર્યા વગરના ફેરફાર
+                <i class="fa-solid fa-circle-exclamation mr-1"></i> Unsaved changes
             </span>
             <button id="btn-download" type="button" class="btn btn-ghost">
-                <i class="fa-solid fa-download"></i> JSON ડાઉનલોડ
+                <i class="fa-solid fa-download"></i> Download JSON
             </button>
             <button id="btn-publish" type="button" class="btn btn-primary">
-                <i class="fa-solid fa-cloud-arrow-up"></i> સાઇટ પર પબ્લિશ કરો
+                <i class="fa-solid fa-cloud-arrow-up"></i> Publish to site
             </button>
         </div>
     </section>
@@ -146,7 +144,7 @@
     <section>
         <div class="flex items-center justify-between mb-3">
             <h2 class="text-lg font-bold text-maroon">
-                પ્રોડક્ટ્સ <span id="count-badge" class="text-sm font-medium text-gray-500"></span>
+                Products <span id="count-badge" class="text-sm font-medium text-gray-500"></span>
             </h2>
             <select id="list-filter" class="field !w-auto text-sm"></select>
         </div>
@@ -159,7 +157,7 @@
 <div id="editor" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm overflow-y-auto p-4">
     <div class="bg-ivory rounded-2xl max-w-2xl w-full mx-auto my-6 border-2 border-gold shadow-2xl">
         <div class="flex items-center justify-between px-6 py-4 border-b border-gold/30">
-            <h3 id="editor-title" class="text-xl font-bold text-maroon">સાડીની વિગતો</h3>
+            <h3 id="editor-title" class="text-xl font-bold text-maroon">Saree details</h3>
             <button id="editor-close" type="button" class="w-9 h-9 rounded-full bg-maroon/10 text-maroon hover:bg-maroon hover:text-gold transition">
                 <i class="fa-solid fa-xmark"></i>
             </button>
@@ -168,7 +166,7 @@
         <div class="p-6 space-y-5">
             <!-- photo -->
             <div>
-                <span class="lbl">સાડીનો ફોટો (Photo)</span>
+                <span class="lbl">Photo</span>
                 <div class="flex flex-col sm:flex-row gap-4 items-start">
                     <div class="w-32 h-40 rounded-xl overflow-hidden border border-gold/40 bg-maroon-light shrink-0">
                         <img id="photo-preview" alt="" class="w-full h-full object-cover">
@@ -176,11 +174,11 @@
                     <div class="flex-1 space-y-2">
                         <input id="photo-input" type="file" accept="image/*" class="field text-sm">
                         <p class="text-xs text-gray-500">
-                            ફોટો આપોઆપ નાનો (max 1000px, JPEG) થઈ જશે જેથી સાઇટ ઝડપી રહે.
+                            The photo is resized automatically (max 1000px, JPEG) to keep the site fast.
                         </p>
-                        <input id="photo-url" class="field text-xs" placeholder="અથવા ફોટાની લિંક પેસ્ટ કરો (image URL)">
+                        <input id="photo-url" class="field text-xs" placeholder="...or paste an image URL">
                         <button id="photo-clear" type="button" class="btn btn-ghost text-xs">
-                            <i class="fa-solid fa-trash-can"></i> ફોટો હટાવો
+                            <i class="fa-solid fa-trash-can"></i> Remove photo
                         </button>
                     </div>
                 </div>
@@ -188,35 +186,35 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="sm:col-span-2">
-                    <label class="lbl" for="f-title">સાડીનું નામ (ગુજરાતી) *</label>
-                    <input id="f-title" class="field" placeholder="દા.ત. શુદ્ધ કાંજીવરમ સિલ્ક સાડી">
+                    <label class="lbl" for="f-title">Saree name *</label>
+                    <input id="f-title" class="field" placeholder="e.g. Pure Kanjivaram Silk Saree">
                 </div>
                 <div class="sm:col-span-2">
-                    <label class="lbl" for="f-english">English title</label>
-                    <input id="f-english" class="field" placeholder="e.g. Pure Kanjivaram Silk Saree">
+                    <label class="lbl" for="f-english">Short tagline (shown above the name)</label>
+                    <input id="f-english" class="field" placeholder="e.g. Wedding Silk">
                 </div>
                 <div>
-                    <label class="lbl" for="f-category">કેટેગરી *</label>
+                    <label class="lbl" for="f-category">Category *</label>
                     <select id="f-category" class="field"></select>
                 </div>
                 <div>
-                    <label class="lbl" for="f-occasion">પ્રસંગ (Occasion)</label>
-                    <input id="f-occasion" class="field" placeholder="દા.ત. લગ્ન અને શુભ પ્રસંગ">
+                    <label class="lbl" for="f-occasion">Occasion</label>
+                    <input id="f-occasion" class="field" placeholder="e.g. Weddings &amp; festive">
                 </div>
                 <div class="sm:col-span-2">
-                    <label class="lbl" for="f-fabric">ફેબ્રિક અને કારીગરી</label>
-                    <input id="f-fabric" class="field" placeholder="દા.ત. પ્યોર મલબેરી સિલ્ક અને ગોલ્ડન જરી બોર્ડર">
+                    <label class="lbl" for="f-fabric">Fabric &amp; work</label>
+                    <input id="f-fabric" class="field" placeholder="e.g. Pure mulberry silk with golden zari border">
                 </div>
                 <div>
-                    <label class="lbl" for="f-price">કિંમત (વૈકલ્પિક)</label>
-                    <input id="f-price" class="field" placeholder="દા.ત. ₹ 12,500 થી">
+                    <label class="lbl" for="f-price">Price (optional)</label>
+                    <input id="f-price" class="field" placeholder="e.g. From ₹12,500">
                 </div>
             </div>
         </div>
 
         <div class="flex items-center justify-end gap-3 px-6 py-4 border-t border-gold/30 bg-ivory-warm rounded-b-2xl">
-            <button id="editor-cancel" type="button" class="btn btn-ghost">રદ કરો</button>
-            <button id="editor-save" type="button" class="btn btn-primary"><i class="fa-solid fa-check"></i> સાચવો</button>
+            <button id="editor-cancel" type="button" class="btn btn-ghost">Cancel</button>
+            <button id="editor-save" type="button" class="btn btn-primary"><i class="fa-solid fa-check"></i> Save</button>
         </div>
     </div>
 </div>
@@ -225,7 +223,7 @@
 <div id="cat-manager" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm overflow-y-auto p-4">
     <div class="bg-ivory rounded-2xl max-w-lg w-full mx-auto my-10 border-2 border-gold shadow-2xl">
         <div class="flex items-center justify-between px-6 py-4 border-b border-gold/30">
-            <h3 class="text-xl font-bold text-maroon">કેટેગરી મેનેજ કરો</h3>
+            <h3 class="text-xl font-bold text-maroon">Manage categories</h3>
             <button id="cat-close" type="button" class="w-9 h-9 rounded-full bg-maroon/10 text-maroon hover:bg-maroon hover:text-gold transition">
                 <i class="fa-solid fa-xmark"></i>
             </button>
@@ -233,11 +231,11 @@
         <div class="p-6 space-y-4">
             <div id="cat-list" class="space-y-2"></div>
             <div class="flex gap-2 pt-2 border-t border-gold/25">
-                <input id="cat-new" class="field" placeholder="નવી કેટેગરીનું નામ, દા.ત. બાંધણી">
+                <input id="cat-new" class="field" placeholder="New category name, e.g. Bandhani">
                 <button id="cat-add" type="button" class="btn btn-gold shrink-0"><i class="fa-solid fa-plus"></i></button>
             </div>
             <p class="text-xs text-gray-500">
-                કેટેગરી કાઢી નાખતા પહેલા તેમાંની બધી સાડીઓ બીજી કેટેગરીમાં ખસેડવી પડશે.
+                Move a category's sarees elsewhere before deleting it.
             </p>
         </div>
     </div>
@@ -377,10 +375,10 @@ async function loadCatalogLocal() {
         const res = await fetch(CATALOG_PATH + '?v=' + Date.now(), { cache: 'no-store' });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         catalog = await res.json();
-        log('data/catalog.json સાઇટ પરથી વાંચ્યું (offline mode).');
+        log('Read data/catalog.json from the site (offline mode).');
     } catch (e) {
         catalog = { categories: [], products: [] };
-        log('કેટલોગ મળ્યો નહીં — ખાલી કેટલોગથી શરૂ કરીએ છીએ.', 'error');
+        log('Catalogue not found — starting with an empty one.', 'error');
     }
     normaliseCatalog();
     renderAll();
@@ -389,26 +387,26 @@ async function loadCatalogLocal() {
 async function connect() {
     saveConfig();
     if (!cfg.owner || !cfg.repo || !cfg.token) {
-        log('Owner, repo અને token ત્રણેય ભરવા જરૂરી છે.', 'error');
+        log('Owner, repo and token are all required.', 'error');
         return;
     }
     try {
-        log('GitHub સાથે કનેક્ટ થઈ રહ્યા છીએ...');
+        log('Connecting to GitHub...');
         const file = await ghRead(CATALOG_PATH);
         if (file) {
             catalog = JSON.parse(b64decode(file.content));
             catalogSha = file.sha;
-            log('કેટલોગ GitHub પરથી આવી ગયો (' + (catalog.products || []).length + ' પ્રોડક્ટ્સ).', 'ok');
+            log('Catalogue loaded from GitHub (' + (catalog.products || []).length + ' products).', 'ok');
         } else {
             catalogSha = null;
-            log('રેપોમાં હજી catalog.json નથી — પબ્લિશ કરતી વખતે બની જશે.');
+            log('No catalog.json in the repo yet — it will be created when you publish.');
         }
         setStatus(true, cfg.owner + '/' + cfg.repo);
         normaliseCatalog();
         renderAll();
         setDirty(false);
     } catch (err) {
-        setStatus(false, 'કનેક્ટ નિષ્ફળ');
+        setStatus(false, 'Connection failed');
         log(err.message, 'error');
     }
 }
@@ -436,7 +434,7 @@ function renderCategoryOptions() {
 
     const filter = $('list-filter');
     const current = filter.value || 'all';
-    filter.innerHTML = '<option value="all">બધી કેટેગરી</option>';
+    filter.innerHTML = '<option value="all">All categories</option>';
     catalog.categories.forEach(c => {
         const o = document.createElement('option');
         o.value = c.id; o.textContent = c.label;
@@ -455,7 +453,7 @@ function renderProductList() {
 
     if (!items.length) {
         list.innerHTML = '<div class="col-span-full text-center py-10 text-maroon/60 bg-ivory rounded-2xl border border-dashed border-gold/50">' +
-            '<i class="fa-solid fa-box-open text-2xl mb-2 block text-gold-dark"></i>કોઈ પ્રોડક્ટ નથી. ઉપરના “નવી સાડી ઉમેરો” બટનથી શરૂ કરો.</div>';
+            '<i class="fa-solid fa-box-open text-2xl mb-2 block text-gold-dark"></i>No products yet. Start with the “Add new saree” button above.</div>';
         return;
     }
 
@@ -470,17 +468,17 @@ function renderProductList() {
             </div>
             <div class="flex-1 min-w-0">
                 <p class="text-[10px] uppercase tracking-wider text-gold-dark font-bold truncate">${categoryLabel(item.category)}</p>
-                <h3 class="font-bold text-maroon text-sm leading-snug truncate">${item.title || '(નામ નથી)'}</h3>
+                <h3 class="font-bold text-maroon text-sm leading-snug truncate">${item.title || '(untitled)'}</h3>
                 <p class="text-xs text-gray-500 truncate">${item.englishTitle || ''}</p>
             </div>
             <div class="flex flex-col gap-1 shrink-0">
                 <div class="flex gap-1">
-                    <button type="button" data-act="up" class="w-8 h-8 rounded-lg bg-maroon/5 text-maroon hover:bg-maroon/15" title="ઉપર"><i class="fa-solid fa-chevron-up text-xs"></i></button>
-                    <button type="button" data-act="down" class="w-8 h-8 rounded-lg bg-maroon/5 text-maroon hover:bg-maroon/15" title="નીચે"><i class="fa-solid fa-chevron-down text-xs"></i></button>
+                    <button type="button" data-act="up" class="w-8 h-8 rounded-lg bg-maroon/5 text-maroon hover:bg-maroon/15" title="Move up"><i class="fa-solid fa-chevron-up text-xs"></i></button>
+                    <button type="button" data-act="down" class="w-8 h-8 rounded-lg bg-maroon/5 text-maroon hover:bg-maroon/15" title="Move down"><i class="fa-solid fa-chevron-down text-xs"></i></button>
                 </div>
                 <div class="flex gap-1">
-                    <button type="button" data-act="edit" class="w-8 h-8 rounded-lg bg-maroon text-gold hover:bg-maroon-light" title="એડિટ"><i class="fa-solid fa-pen text-xs"></i></button>
-                    <button type="button" data-act="del" class="w-8 h-8 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 border border-red-200" title="કાઢી નાખો"><i class="fa-solid fa-trash text-xs"></i></button>
+                    <button type="button" data-act="edit" class="w-8 h-8 rounded-lg bg-maroon text-gold hover:bg-maroon-light" title="Edit"><i class="fa-solid fa-pen text-xs"></i></button>
+                    <button type="button" data-act="del" class="w-8 h-8 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 border border-red-200" title="Delete"><i class="fa-solid fa-trash text-xs"></i></button>
                 </div>
             </div>`;
 
@@ -508,7 +506,7 @@ function moveProduct(from, to) {
 function deleteProduct(id) {
     const item = catalog.products.find(p => String(p.id) === String(id));
     if (!item) return;
-    if (!confirm('“' + (item.title || 'આ પ્રોડક્ટ') + '” કાઢી નાખવી છે?')) return;
+    if (!confirm('Delete “' + (item.title || 'this product') + '”?')) return;
     catalog.products = catalog.products.filter(p => String(p.id) !== String(id));
     setDirty(true);
     renderProductList();
@@ -520,7 +518,7 @@ function openEditor(id) {
     editorPhoto = null;
     const item = id != null ? catalog.products.find(p => String(p.id) === String(id)) : null;
 
-    $('editor-title').textContent = item ? 'સાડી એડિટ કરો' : 'નવી સાડી ઉમેરો';
+    $('editor-title').textContent = item ? 'Edit saree' : 'Add new saree';
     $('f-title').value = item ? (item.title || '') : '';
     $('f-english').value = item ? (item.englishTitle || '') : '';
     $('f-fabric').value = item ? (item.fabric || '') : '';
@@ -559,10 +557,10 @@ function processPhoto(file) {
                 canvas.getContext('2d').drawImage(img, 0, 0, width, height);
                 resolve(canvas.toDataURL('image/jpeg', 0.82));
             };
-            img.onerror = () => reject(new Error('ફોટો વાંચી શકાયો નહીં.'));
+            img.onerror = () => reject(new Error('Could not read the photo.'));
             img.src = reader.result;
         };
-        reader.onerror = () => reject(new Error('ફાઇલ વાંચી શકાઈ નહીં.'));
+        reader.onerror = () => reject(new Error('Could not read the file.'));
         reader.readAsDataURL(file);
     });
 }
@@ -575,7 +573,7 @@ $('photo-input').addEventListener('change', async (e) => {
         editorPhoto = { kind: 'upload', dataUrl: dataUrl };
         $('photo-preview').src = dataUrl;
         $('photo-url').value = '';
-        log('ફોટો તૈયાર થયો (' + Math.round(dataUrl.length * 0.75 / 1024) + ' KB). પબ્લિશ કરતી વખતે અપલોડ થશે.');
+        log('Photo ready (' + Math.round(dataUrl.length * 0.75 / 1024) + ' KB). It uploads when you publish.');
     } catch (err) {
         log(err.message, 'error');
     }
@@ -596,8 +594,8 @@ $('photo-clear').addEventListener('click', () => {
 
 $('editor-save').addEventListener('click', () => {
     const title = $('f-title').value.trim();
-    if (!title) { alert('સાડીનું નામ ભરવું જરૂરી છે.'); return; }
-    if (!$('f-category').value) { alert('પહેલાં એક કેટેગરી બનાવો.'); return; }
+    if (!title) { alert('Saree name is required.'); return; }
+    if (!$('f-category').value) { alert('Create a category first.'); return; }
 
     let item = editingId != null ? catalog.products.find(p => String(p.id) === String(editingId)) : null;
     const isNew = !item;
@@ -627,7 +625,7 @@ $('editor-save').addEventListener('click', () => {
     setDirty(true);
     closeEditor();
     renderProductList();
-    log((isNew ? 'ઉમેરાયું: ' : 'અપડેટ થયું: ') + title + ' — પબ્લિશ કરવાનું બાકી.');
+    log((isNew ? 'Added: ' : 'Updated: ') + title + ' — not published yet.');
 });
 
 $('editor-close').addEventListener('click', closeEditor);
@@ -657,7 +655,7 @@ function renderCategoryManager() {
 
         row.querySelector('button').addEventListener('click', () => {
             if (used > 0) {
-                alert('આ કેટેગરીમાં ' + used + ' સાડી છે. પહેલાં તેમને બીજી કેટેગરીમાં ખસેડો.');
+                alert('This category has ' + used + ' saree(s). Move them to another category first.');
                 return;
             }
             catalog.categories.splice(i, 1);
@@ -689,7 +687,7 @@ $('cat-close').addEventListener('click', () => $('cat-manager').classList.add('h
 /* ------------------------------------------------------------ publish */
 async function publish() {
     if (!cfg.token || !cfg.owner || !cfg.repo) {
-        log('પહેલાં GitHub કનેક્ટ કરો, અથવા “JSON ડાઉનલોડ” વાપરો.', 'error');
+        log('Connect GitHub first, or use “Download JSON”.', 'error');
         return;
     }
     const btn = $('btn-publish');
@@ -698,7 +696,7 @@ async function publish() {
     try {
         // 1. upload any queued photos
         for (const up of pendingUploads) {
-            log('ફોટો અપલોડ: ' + up.path);
+            log('Uploading photo: ' + up.path);
             await ghWrite(up.path, up.base64, 'Add photo ' + up.path);
         }
         pendingUploads = [];
@@ -711,7 +709,7 @@ async function publish() {
         await ghWrite(CATALOG_PATH, b64encode(json), 'Update catalog (' + catalog.products.length + ' products)', catalogSha);
 
         setDirty(false);
-        log('પબ્લિશ થઈ ગયું! Netlify એકાદ મિનિટમાં સાઇટ અપડેટ કરશે.', 'ok');
+        log('Published! Netlify will update the site in about a minute.', 'ok');
     } catch (err) {
         log(err.message, 'error');
     } finally {
@@ -732,15 +730,15 @@ $('btn-download').addEventListener('click', () => {
     a.download = 'catalog.json';
     a.click();
     URL.revokeObjectURL(a.href);
-    log('catalog.json ડાઉનલોડ થયું. તેને રેપોના data/ ફોલ્ડરમાં મૂકો.');
+    log('catalog.json downloaded. Put it in the data/ folder of the repo.');
 });
 
 $('btn-forget').addEventListener('click', () => {
     localStorage.removeItem(CFG_KEY);
     $('gh-token').value = '';
     cfg.token = '';
-    setStatus(false, 'કનેક્ટ નથી');
-    log('ટોકન આ બ્રાઉઝરમાંથી કાઢી નાખ્યું.');
+    setStatus(false, 'Not connected');
+    log('Token removed from this browser.');
 });
 
 $('conn-toggle').addEventListener('click', () => {

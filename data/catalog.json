@@ -1,90 +1,90 @@
 {
   "categories": [
-    { "id": "kanjivaram", "label": "કાંજીવરમ" },
-    { "id": "patola", "label": "પાટણ પટોળા" },
-    { "id": "designer", "label": "ડિઝાઇનર સાડી" },
-    { "id": "bridal", "label": "ફેન્સી અને બ્રાઇડલ" }
+    { "id": "kanjivaram", "label": "Kanjivaram Silk" },
+    { "id": "patola", "label": "Patan Patola" },
+    { "id": "designer", "label": "Designer Sarees" },
+    { "id": "bridal", "label": "Fancy & Bridal" }
   ],
   "products": [
     {
       "id": 1,
       "category": "kanjivaram",
-      "title": "શુદ્ધ કાંજીવરમ સિલ્ક સાડી",
-      "englishTitle": "Pure Kanjivaram Silk Saree",
-      "fabric": "પ્યોર મલબેરી સિલ્ક અને અસલી ગોલ્ડન જરી બોર્ડર",
-      "occasion": "લગ્ન અને શુભ પ્રસંગ",
+      "title": "Pure Kanjivaram Silk Saree",
+      "englishTitle": "Wedding Silk",
+      "fabric": "Pure mulberry silk with a genuine golden zari border",
+      "occasion": "Weddings & auspicious occasions",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80"
+      "image": "https://images.unsplash.com/photo-1679006831648-7c9ea12e5807?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 2,
       "category": "patola",
-      "title": "રાજવી પાટણ પટોળા સિલ્ક",
-      "englishTitle": "Patola Silk Saree",
-      "fabric": "પરંપરાગત ડબલ ઇકત વણાટ અને રિચ પલ્લુ",
-      "occasion": "પરંપરાગત અને તહેવાર",
+      "title": "Royal Patan Patola Silk",
+      "englishTitle": "Double Ikat",
+      "fabric": "Traditional double-ikat weave with a rich pallu",
+      "occasion": "Traditional & festive",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=700&q=80"
+      "image": "https://images.unsplash.com/photo-1692992193981-d3d92fabd9cb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 3,
       "category": "designer",
-      "title": "આર્ટ ડિઝાઇનર હેન્ડવર્ક સાડી",
-      "englishTitle": "Art Designer Saree",
-      "fabric": "પ્રીમિયમ ઓર્ગેન્ઝા / ટિશ્યુ સિલ્ક સાથે ઝરદોશી વર્ક",
-      "occasion": "રિસેપ્શન અને પાર્ટી વેર",
+      "title": "Art Designer Handwork Saree",
+      "englishTitle": "Reception Wear",
+      "fabric": "Premium organza / tissue silk with zardozi work",
+      "occasion": "Receptions & parties",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80"
+      "image": "https://images.unsplash.com/photo-1710967074868-2041e4f44c17?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 4,
       "category": "bridal",
-      "title": "રોયલ બ્રાઇડલ પાનેતર અને ઘરચોળા",
-      "englishTitle": "Fancy & Bridal Collection",
-      "fabric": "હેવી બાંધણી, ગજી સિલ્ક અને બ્રાઇડલ એમ્બ્રોઇડરી",
-      "occasion": "બ્રાઇડલ વેડિંગ ટ્રુસો",
+      "title": "Royal Bridal Panetar & Gharchola",
+      "englishTitle": "Bridal Trousseau",
+      "fabric": "Heavy bandhani, gaji silk and bridal embroidery",
+      "occasion": "Bridal trousseau",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"
+      "image": "https://images.unsplash.com/photo-1654764746225-e63f5e90facd?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 5,
       "category": "kanjivaram",
-      "title": "મરૂન એન્ડ ગોલ્ડ ટેમ્પલ બોર્ડર કાંજીવરમ",
-      "englishTitle": "Temple Border Kanjivaram",
-      "fabric": "હેન્ડલૂમ પ્યોર સિલ્ક અને એન્ટિક કોપર-ગોલ્ડ જરી",
-      "occasion": "બ્રાઇડલ અને ફેસ્ટિવ",
+      "title": "Maroon & Gold Temple Border Kanjivaram",
+      "englishTitle": "Temple Border",
+      "fabric": "Handloom pure silk with antique copper-gold zari",
+      "occasion": "Bridal & festive",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1610030469668-8e9f641aaf27?auto=format&fit=crop&w=700&q=80"
+      "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 6,
       "category": "patola",
-      "title": "ગુજરાતી હેરિટેજ નવરત્ન પટોળા",
-      "englishTitle": "Navratna Heritage Patola",
-      "fabric": "શુદ્ધ રેશમ અને પરંપરાગત હાથી-પોપટ ભાત",
-      "occasion": "લગ્ન અને ખાસ અવસર",
+      "title": "Gujarati Heritage Navratna Patola",
+      "englishTitle": "Heritage Weave",
+      "fabric": "Pure silk with traditional elephant-and-parrot motifs",
+      "occasion": "Weddings & special occasions",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1618901185975-d59f7091bcfe?auto=format&fit=crop&w=700&q=80"
+      "image": "https://images.unsplash.com/photo-1610189012906-4c0aa9b9781e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 7,
       "category": "designer",
-      "title": "પેસ્ટલ શેડ સ્ટોન એન્ડ કટદાના સાડી",
-      "englishTitle": "Pastel Cutdana Designer Saree",
-      "fabric": "સોફ્ટ શિફોન અને પ્યોર ક્રેપ સિલ્ક",
-      "occasion": "સંગીત અને કોકટેલ પાર્ટી",
+      "title": "Pastel Stone & Cutdana Saree",
+      "englishTitle": "Party Wear",
+      "fabric": "Soft chiffon and pure crepe silk",
+      "occasion": "Sangeet & cocktail",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1609357605129-26f69add5d6e?auto=format&fit=crop&w=700&q=80"
+      "image": "https://images.unsplash.com/photo-1727430228383-aa1fb59db8bf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 8,
       "category": "bridal",
-      "title": "મહારાણી વેલ્વેટ અને સિલ્ક બ્રાઇડલ સાડી",
-      "englishTitle": "Maharani Bridal Edition",
-      "fabric": "બનારસી બ્રોકેડ અને રિચ જરી-રેશમ વર્ક",
-      "occasion": "નવવધૂ ખાસ સંગ્રહ",
+      "title": "Maharani Velvet & Silk Bridal Saree",
+      "englishTitle": "Maharani Edition",
+      "fabric": "Banarasi brocade with rich zari and silk work",
+      "occasion": "Bridal special",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1631233859262-0d7b12ea7d4c?auto=format&fit=crop&w=700&q=80"
+      "image": "https://images.unsplash.com/photo-1761125135357-99cbe52a6271?auto=format&fit=crop&w=800&q=80"
     }
   ]
 }
