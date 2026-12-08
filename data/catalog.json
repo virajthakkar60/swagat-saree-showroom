@@ -17,5 +17,16 @@
       "label": "Fancy & Bridal"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": 1,
+      "image": "images/wedding-saree-1796734811407.jpg",
+      "title": "Art patola saree",
+      "englishTitle": "Wedding saree",
+      "category": "kanjivaram",
+      "fabric": "",
+      "occasion": "",
+      "price": ""
+    }
+  ]
 }
