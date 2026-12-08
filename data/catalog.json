@@ -1,21 +1,23 @@
 {
   "categories": [
-    { "id": "kanjivaram", "label": "Kanjivaram Silk" },
-    { "id": "patola", "label": "Patan Patola" },
-    { "id": "designer", "label": "Designer Sarees" },
-    { "id": "bridal", "label": "Fancy & Bridal" }
+    {
+      "id": "kanjivaram",
+      "label": "Kanjivaram Silk"
+    },
+    {
+      "id": "patola",
+      "label": "Patan Patola"
+    },
+    {
+      "id": "designer",
+      "label": "Designer Sarees"
+    },
+    {
+      "id": "bridal",
+      "label": "Fancy & Bridal"
+    }
   ],
   "products": [
-    {
-      "id": 1,
-      "category": "kanjivaram",
-      "title": "Pure Kanjivaram Silk Saree",
-      "englishTitle": "Wedding Silk",
-      "fabric": "Pure mulberry silk with a genuine golden zari border",
-      "occasion": "Weddings & auspicious occasions",
-      "price": "",
-      "image": "https://images.unsplash.com/photo-1679006831648-7c9ea12e5807?auto=format&fit=crop&w=800&q=80"
-    },
     {
       "id": 2,
       "category": "patola",
@@ -27,6 +29,16 @@
       "image": "https://images.unsplash.com/photo-1692992193981-d3d92fabd9cb?auto=format&fit=crop&w=800&q=80"
     },
     {
+      "id": 1,
+      "category": "kanjivaram",
+      "title": "Pure Kanjivaram Silk Saree",
+      "englishTitle": "Wedding Silk",
+      "fabric": "Pure mulberry silk with a genuine golden zari border",
+      "occasion": "Weddings & auspicious occasions",
+      "price": "",
+      "image": "https://images.unsplash.com/photo-1679006831648-7c9ea12e5807?auto=format&fit=crop&w=800&q=80"
+    },
+    {
       "id": 3,
       "category": "designer",
       "title": "Art Designer Handwork Saree",
@@ -34,7 +46,7 @@
       "fabric": "Premium organza / tissue silk with zardozi work",
       "occasion": "Receptions & parties",
       "price": "",
-      "image": "https://images.unsplash.com/photo-1710967074868-2041e4f44c17?auto=format&fit=crop&w=800&q=80"
+      "image": "images/reception-wear-1796697994280.jpg"
     },
     {
       "id": 4,
