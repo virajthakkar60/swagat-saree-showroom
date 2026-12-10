@@ -24,27 +24,27 @@
   "products": [
     {
       "id": 3,
-      "image": "",
+      "image": "images/wedding-1796886835845.jpg",
       "title": "BRIDAL SAREES",
       "englishTitle": "WEDDING",
       "category": "bridal",
       "fabric": "NEWLY MATERIAL WITH JARI BOADER",
       "occasion": "WEDDING WEAR",
-      "price": "2500/-"
+      "price": "3500/-"
     },
     {
       "id": 4,
-      "image": "",
+      "image": "images/wedding-1796886769304.jpg",
       "title": "KANJIVARAM SAREES",
       "englishTitle": "WEDDING",
       "category": "kanjivaram",
       "fabric": "SOFT FABRIC WITH DESIGNER BLOUSE",
       "occasion": "WEDDING",
-      "price": "1500/-"
+      "price": "2700/-"
     },
     {
       "id": 5,
-      "image": "",
+      "image": "images/wedding-1796886678955.jpg",
       "title": "PATOLA SAREES",
       "englishTitle": "WEDDING",
       "category": "patola",
