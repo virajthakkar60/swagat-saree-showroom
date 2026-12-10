@@ -19,6 +19,10 @@
     {
       "id": "bandhani-sarees",
       "label": "SILK SAREES"
+    },
+    {
+      "id": "bandhani-saree",
+      "label": "BANDHANI SAREE"
     }
   ],
   "products": [
@@ -51,6 +55,16 @@
       "fabric": "NEWLY MATERIAL AND DESIGNER BLOUSE",
       "occasion": "WEDDIMG AND FESTIVE",
       "price": "2500/-"
+    },
+    {
+      "id": 6,
+      "image": "",
+      "title": "PURE GAJJI SILK GHARCHOLA",
+      "englishTitle": "WEDDING COLLECTION",
+      "category": "bandhani-saree",
+      "fabric": "GAJJI SILK",
+      "occasion": "WEDDING",
+      "price": "9,500"
     }
   ]
 }
