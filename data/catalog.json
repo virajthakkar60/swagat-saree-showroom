@@ -2,42 +2,26 @@
   "categories": [
     {
       "id": "kanjivaram",
-      "label": "Kanjivaram Silk"
+      "label": "BRIDAL SAREES"
     },
     {
       "id": "patola",
-      "label": "Patan Patola"
+      "label": "BANARASI SAREES"
     },
     {
       "id": "designer",
-      "label": "Designer Sarees"
+      "label": "DESIGNER SAREES"
     },
     {
       "id": "bridal",
-      "label": "Fancy & Bridal"
+      "label": "HEAVY RANGE SAREES"
+    },
+    {
+      "id": "bandhani-sarees",
+      "label": "SILK SAREES"
     }
   ],
   "products": [
-    {
-      "id": 1,
-      "image": "images/wedding-saree-1796734811407.jpg",
-      "title": "Art patola saree",
-      "englishTitle": "Wedding saree",
-      "category": "kanjivaram",
-      "fabric": "",
-      "occasion": "",
-      "price": ""
-    },
-    {
-      "id": 2,
-      "image": "",
-      "title": "soft printed sarees",
-      "englishTitle": "designer printed",
-      "category": "designer",
-      "fabric": "soft fabric",
-      "occasion": "regular",
-      "price": "1400/-"
-    },
     {
       "id": 3,
       "image": "",
