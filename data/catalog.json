@@ -27,6 +27,46 @@
       "fabric": "",
       "occasion": "",
       "price": ""
+    },
+    {
+      "id": 2,
+      "image": "",
+      "title": "soft printed sarees",
+      "englishTitle": "designer printed",
+      "category": "designer",
+      "fabric": "soft fabric",
+      "occasion": "regular",
+      "price": "1400/-"
+    },
+    {
+      "id": 3,
+      "image": "",
+      "title": "BRIDAL SAREES",
+      "englishTitle": "WEDDING",
+      "category": "bridal",
+      "fabric": "NEWLY MATERIAL WITH JARI BOADER",
+      "occasion": "WEDDING WEAR",
+      "price": "2500/-"
+    },
+    {
+      "id": 4,
+      "image": "",
+      "title": "KANJIVARAM SAREES",
+      "englishTitle": "WEDDING",
+      "category": "kanjivaram",
+      "fabric": "SOFT FABRIC WITH DESIGNER BLOUSE",
+      "occasion": "WEDDING",
+      "price": "1500/-"
+    },
+    {
+      "id": 5,
+      "image": "",
+      "title": "PATOLA SAREES",
+      "englishTitle": "WEDDING",
+      "category": "patola",
+      "fabric": "NEWLY MATERIAL AND DESIGNER BLOUSE",
+      "occasion": "WEDDIMG AND FESTIVE",
+      "price": "2500/-"
     }
   ]
 }
